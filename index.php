@@ -1,3 +1,3 @@
 <?php
-echo "On tap cuoi ky mon Ma nguon mo";
+echo "On tap Git va GitHub - Bai 1";
 ?>
